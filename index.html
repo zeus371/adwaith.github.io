@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Adwaith U R | Professional Portfolio</title>
+  <title>Adwaith U R | Cybersecurity</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -18,24 +18,25 @@
     <div class="container nav-wrapper">
       <div class="logo">Adwaith U R</div>
       <div class="nav-links">
-        <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
   </nav>
 
+  <!-- HERO -->
   <header class="hero">
     <div class="container hero-layout">
       <div class="hero-text">
-        <span class="role-badge">Cybersecurity Enthusiast</span>
+        <span class="role-badge">Cybersecurity · Red Team · Ethical Hacker</span>
         <h1>ADWAITH U R</h1>
-        <p>I am an ethical hacker and security researcher specializing in Red Teaming and Vulnerability Assessments. I
-          help organizations stay ahead of emerging threats.</p>
-        <a href="Adwaith_CV.pdf" class="btn-primary" target="_blank">
-  <i class="fas fa-file-alt"></i> View Resume
-</a>
+        <p>I build offensive security tools. WebHound, my web vulnerability scanner, maps findings to MITRE ATT&CK and generates CVSS-scored reports — built from scratch in Python. BCA graduate focused on vulnerability assessment, ethical hacking, and OSINT.</p>
+        <a href="Adwaith_cv.pdf" class="btn-primary" target="_blank">
+          <i class="fas fa-file-alt"></i> View Resume
+        </a>
       </div>
       <div class="hero-img-container">
         <img src="your-photo.jpg" alt="Adwaith U R" class="hero-img">
@@ -43,70 +44,114 @@
     </div>
   </header>
 
-  <section id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-sub">Biography</span>
-        <h2>About Me</h2>
-        <p style="max-width: 700px; margin: 0 auto;">
-          With a deep passion for cybersecurity, I have dedicated myself to understanding the complexities of modern
-          digital defense.
-          My work involves proactive threat hunting, security auditing, and building resilient systems.
-          I am driven by the challenge of finding vulnerabilities before malicious actors do.
-        </p>
-      </div>
-    </div>
-  </section>
-
+  <!-- SKILLS -->
   <section id="skills">
     <div class="container">
-      <div class="section-header">
-        <span class="section-sub">Expertise</span>
-        <h2>Technical Skills</h2>
-      </div>
+      <h2>Technical Skills</h2>
       <div class="skill-grid">
-        <div class="skill-item">Penetration Testing</div>
         <div class="skill-item">Vulnerability Assessment</div>
+        <div class="skill-item">Ethical Hacking</div>
         <div class="skill-item">OSINT</div>
+        <div class="skill-item">Threat Analysis</div>
         <div class="skill-item">Burp Suite</div>
-        <div class="skill-item">Python</div>
+        <div class="skill-item">Nmap</div>
+        <div class="skill-item">Metasploit</div>
+        <div class="skill-item">Wireshark</div>
         <div class="skill-item">Linux</div>
         <div class="skill-item">Network Security</div>
-        <div class="skill-item">Incident Response</div>
+        <div class="skill-item">Python</div>
+        <div class="skill-item">Django</div>
+        <div class="skill-item">C</div>
       </div>
     </div>
   </section>
 
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Django Full Stack Developer Intern — Maitexa Technologies</h3>
+        <p style="font-size: 0.82rem; margin-bottom: 1rem; opacity: 0.5;">Jan 2025 · 1 month</p>
+        <ul style="padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.9rem;">
+          <li>Applied secure coding practices and input validation to protect against common web vulnerabilities.</li>
+          <li>Implemented user authentication and managed database operations with a focus on data integrity.</li>
+          <li>Added security measures against SQLi, XSS, and other OWASP Top 10 vulnerabilities during development.</li>
+          <li>Developed web modules using Python (Django), HTML, CSS, and JavaScript.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
   <section id="projects">
     <div class="container">
-      <div class="section-header">
-        <span class="section-sub">Portfolio</span>
-        <h2>Key Projects</h2>
-      </div>
+      <h2>Projects</h2>
       <div class="grid-3">
+
         <div class="card">
-          <i class="fas fa-shield-alt card-icon"></i>
+          <i class="fas fa-bug" style="font-size: 1.4rem; margin-bottom: 1rem; display: block;"></i>
+          <h3>WebHound</h3>
+          <p>Modular web vulnerability scanner built in Python. Detects SQLi, XSS, and open redirects; maps findings to MITRE ATT&CK; generates CVSS-scored PDF/JSON reports with CVE lookup via the NVD API.</p>
+          <a href="https://github.com/zeus371/webhound" target="_blank" style="display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 1.25rem; font-size: 0.82rem; opacity: 0.6; transition: opacity 0.2s;">
+            <i class="fab fa-github"></i> View on GitHub
+          </a>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-shield-alt" style="font-size: 1.4rem; margin-bottom: 1rem; display: block;"></i>
           <h3>ScamSense</h3>
-          <p>A comprehensive Cyber Scam Reporting Platform designed to help victims report fraud and track malicious
-            actors
-            using OSINT techniques.</p>
+          <p>Cyber scam reporting and awareness platform with reporting workflows, category filtering, and location-based scam mapping — built with secure data handling practices using Django.</p>
+          <a href="https://github.com/zeus371/scamsense" target="_blank" style="display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 1.25rem; font-size: 0.82rem; opacity: 0.6; transition: opacity 0.2s;">
+            <i class="fab fa-github"></i> View on GitHub
+          </a>
+        </div>
+
       </div>
     </div>
   </section>
 
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+      <h2>Certifications & Training</h2>
+      <div class="grid-3">
+
+        <div class="card">
+          <i class="fas fa-certificate" style="font-size: 1.4rem; margin-bottom: 1rem; display: block;"></i>
+          <h3>Cybersecurity & Ethical Hacking</h3>
+          <p style="font-size: 0.85rem; opacity: 0.6;">Kenonics</p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-flag" style="font-size: 1.4rem; margin-bottom: 1rem; display: block;"></i>
+          <h3>TryHackMe Labs</h3>
+          <p style="font-size: 0.85rem; opacity: 0.6;">Hands-on offensive security labs and CTF challenges.</p>
+          <a href="https://tryhackme.com/p/zeu5" target="_blank" style="display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 1.25rem; font-size: 0.82rem; opacity: 0.6; transition: opacity 0.2s;">
+            <i class="fas fa-external-link-alt"></i> View Profile
+          </a>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-shield-alt" style="font-size: 1.4rem; margin-bottom: 1rem; display: block;"></i>
+          <h3>CompTIA Security+</h3>
+          <p style="font-size: 0.85rem; opacity: 0.6;">In Progress</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
   <section id="contact">
     <div class="container">
-      <div class="section-header">
-        <span class="section-sub">Get In Touch</span>
-        <h2>Let's Connect</h2>
-      </div>
+      <h2>Let's Connect</h2>
+      <p style="margin-bottom: 1.5rem;">Open to entry-level cybersecurity roles and red team opportunities.</p>
       <div class="contact-actions">
-        <a href="mailto:adwaithur.contact@gmail.com" class="social-btn" aria-label="Email"><i
-            class="fas fa-envelope"></i></a>
-        <a href="https://www.linkedin.com/in/adwaithur" target="_blank" class="social-btn" aria-label="LinkedIn"><i
-            class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/zeus371" target="_blank" class="social-btn" aria-label="GitHub"><i
-            class="fab fa-github"></i></a>
+        <a href="mailto:adwaithur.contact@gmail.com" class="social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/adwaithur" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/zeus371" target="_blank" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://tryhackme.com/p/zeu5" target="_blank" class="social-btn" aria-label="TryHackMe"><i class="fas fa-skull-crossbones"></i></a>
       </div>
     </div>
   </section>
@@ -118,5 +163,4 @@
   </footer>
 
 </body>
-
 </html>
